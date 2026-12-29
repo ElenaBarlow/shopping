@@ -4,7 +4,7 @@ Your order is on the way!
 
 Hey Peter Anderson,
 
-This email is to confirm we've received your order. Once everything is ready to ship, We will send another email with tracking details and other information about your package.
+This email is to confirm we've received your order. Once everything is ready to ship, we will send another email with tracking details and other information about your package.
 
 If you have any questions, send us an email at hello@checkout-mail.com and we'll be happy to help.
 
