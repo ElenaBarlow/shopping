@@ -3,295 +3,231 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-<title>Transactional Email</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet" />
+<title>Order confirmation | Shopping</title>
 <style type="text/css">
-
-   body {
-     margin: 0 auto;
-     background-color: #cccccc; 
-   }
-
-   table {
-     border-spacing: 0;
-   } 
-
-   td {
-     padding: 0;
-     
-   } 
-   img {
-     border: 0;
-   } 
-   
-   .wrapper {
-     width: 100%;
-     table-layout: fixed;
-     background-color: #f9fafb;;
-     padding: 15px 0 15px 0;
-     border-radius: 5px;
-   } 
-
-   .main {
-    border-radius: 5px;
-    box-shadow: 0 4px 6px #0000004d, 0 1px 3px #00000014;
-     margin: 0 auto;
-     width: 100%;
-     max-width: 600px;
-     border-spacing: 0;
-     background-color: #ffffff;
-     color: #000;
-     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-     font-size: 19px;
-   } 
-   .order-three-columns {
-     padding: 0 20px 20px 20px;
-   }
-   .order-three-columns .column {
-     width: 100%;
-   }
-  
-   .product img {
-     vertical-align: middle; 
-   }
-   .product-details {
-     display: inline-block;
-     vertical-align: middle;
-     margin-left: 10px;
-   }
-   .product-details p {
-     display: inline-block;
-     margin: 0;
-     padding-right: 10px;
-     margin-right: 70px; 
-   }
-  
-   .right-aligned-columns {
-     width: 100%;
-     text-align: center;
-     padding-top: 20px;
-   }
-   .right-aligned-columns p {
-     display: inline-block;
-     margin: 0 10px;
-   }
-   .total-price-span {
-     border-top: 1px solid #cccccc;
-     padding-top: 10px;
-     padding-left: 7px;
-   }
-   .customer-info {
-     padding: 0 20px 0 20px;
-   }
-   .column {
-     width: 50%;
-   }
-   .content {
-     padding: 10px;
-   } 
-   a {
-    color: #15c;
-   } 
-   .button {
-    background-color: #000;
-    color: #ffffff;
-    padding: 10px 15px;
-    border-radius: 5px;
-    text-decoration: none;
-    box-shadow: 0 5px 15px #0000004d, 0 5px 5px #00000033;
-    transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.button:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px #00000066, 0 8px 8px #0000004d;
-}
-
-p {
-    font-family: "Oswald", sans-serif;
-}
-.social-icons img {
-     padding-top: 7px;
-     vertical-align: middle; 
-   }
+  @media screen and (max-width: 600px) {
+    .stack-column {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+    }
+  }
 </style>
 </head>
-<body>
-   <center class="wrapper">
-      <table class="main" align="center">
-        
-        <tr>
-          <td>
-            <table width="100%">
-              <tr>
-                <td style="padding-top: 10px; text-align: center; padding-bottom: 20px;">
-                    <img src="img/EmailShoppingLogo.png" alt="EmailShoppingLogo" width="300" style="padding-bottom: 30px;" >
-                    <img src="img/Delivery-Background-PNG.png" alt="delivery-image" width="590"   style="max-width: 100%; padding-bottom: 10px; border-radius: 25%;">
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr> 
+<body style="margin: 0; padding: 0; background-color: #f9fafb;">
+  <center style="width: 100%; background-color: #f9fafb;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f9fafb" style="width: 100%; border-collapse: collapse; border-spacing: 0; table-layout: fixed; background-color: #f9fafb;">
+      <tr>
+        <td align="center" style="padding: 15px 0;">
+          <!--[if mso]>
+          <table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+              <td>
+          <![endif]-->
+          <table role="presentation" class="main" width="600" align="center" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width: 100%; max-width: 600px; margin: 0 auto; border-collapse: collapse; border-spacing: 0; border-radius: 5px; box-shadow: 0 4px 6px #0000004d, 0 1px 3px #00000014; background-color: #ffffff; color: #000000; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; font-size: 19px;">
+            <tr>
+              <td align="center" style="padding: 10px 5px 20px; text-align: center;">
+                <a href="https://checkout-mail.pages.dev/" style="text-decoration: none;">
+                  <img src="https://checkout-mail.pages.dev/img/EmailShoppingLogo.png" alt="Shopping logo" width="300" style="display: block; width: 300px; max-width: 100%; height: auto; margin: 0 auto 30px; border: 0;" />
+                </a>
+                <img src="https://checkout-mail.pages.dev/img/Delivery-Background-PNG.png" alt="A delivery courier standing beside a green delivery van" width="590" style="display: block; width: 100%; max-width: 590px; height: auto; margin: 0 auto; padding-bottom: 10px; border: 0; border-radius: 25%;" />
+              </td>
+            </tr>
 
-        <tr>
-          <td>
-            <table width="100%">
-              <tr>
-                <td style="padding-left: 20px; padding-right: 20px; border-top: 1px solid #cccccc;">
-                  <p style=" font-size: 23px; font-weight: bold; ">Your order is on the way!</p> 
-                  <p>Hey Peter Anderson,</p>
-                  <p> This email is to confirm we've received your order. Once everything is ready to ship, We will send another email
-                      with tracking details and other information about your package.
-                  </p>
-                  <p>If you have any questions, send us an email at <a href="mailto:shoppify@gmail.com">shopping@gmail.com</a> and we'll be happy to help.</p>
-                  <p style="margin-top: 30px; margin-bottom: 30px;"><a class="button" href="#">View order</a> or <a href="#">Visit our shop</a></p>
-                </td>
-              </tr>
-            </table>
-          </td>
-        </tr> 
+            <tr>
+              <td style="padding: 0 20px; border-top: 1px solid #cccccc;">
+                <p style="margin: 23px 0 19px; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 23px; font-weight: bold; line-height: 34px;">Your order is on the way!</p>
+                <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Hey Peter Anderson,</p>
+                <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">This email is to confirm we've received your order. Once everything is ready to ship, We will send another email with tracking details and other information about your package.</p>
+                <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">If you have any questions, send us an email at <a href="mailto:hello@checkout-mail.com" style="color: #15c; text-decoration: underline;">hello@checkout-mail.com</a> and we'll be happy to help.</p>
+                <div style="margin: 30px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; border-spacing: 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">
+                    <tr>
+                      <td bgcolor="#000000" style="padding: 10px 15px; border-radius: 5px; box-shadow: 0 5px 15px #0000004d, 0 5px 5px #00000033; background-color: #000000;">
+                        <a href="https://checkout-mail.pages.dev/order" style="color: #ffffff; text-decoration: none; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">View order</a>
+                      </td>
+                      <td style="padding: 0 5px;">or</td>
+                      <td><a href="https://checkout-mail.pages.dev/shop" style="color: #15c; text-decoration: underline;">Visit our shop</a></td>
+                    </tr>
+                  </table>
+                </div>
+              </td>
+            </tr>
 
-        <tr>
-            <td>
-              <table width="100%">
-                 <tr>
-                   <td class="order-three-columns" style="border-top: 1px solid #cccccc; border-bottom: 1px solid #cccccc;">
-                     <p style="padding-left: 20px; color: #000; font-weight: bold; font-size: 20px; margin-bottom: 25px;">Order summary</p>
-                      <table class="column">
+            <tr>
+              <td style="padding: 0 20px 20px; border-top: 1px solid #cccccc; border-bottom: 1px solid #cccccc;">
+                <p style="margin: 20px 0 25px; padding-left: 20px; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 20px; font-weight: bold; line-height: 30px;">Order summary</p>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border-spacing: 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px;">
+                  <tr>
+                    <td width="60" valign="middle" style="width: 60px; padding: 0 10px 20px 0; vertical-align: middle;">
+                      <img src="https://checkout-mail.pages.dev/img/earphones.jpg" alt="White over-ear headphones" width="60" style="display: block; width: 60px; height: auto; border: 0;" />
+                    </td>
+                    <td valign="middle" style="padding: 0 10px 20px 0; vertical-align: middle;">
+                      <p style="margin: 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Audio-tech Headphones x 1</p>
+                    </td>
+                    <td width="55" align="right" valign="middle" style="width: 55px; padding: 0 0 20px; text-align: right; vertical-align: middle;">
+                      <p style="margin: 0; color: #646464; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; font-weight: bold; line-height: 28px;">$99.99</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="60" valign="middle" style="width: 60px; padding: 20px 10px 30px 0; border-top: 1px solid #cccccc; border-bottom: 1px solid #cccccc; vertical-align: middle;">
+                      <img src="https://checkout-mail.pages.dev/img/charger.jpg" alt="Black smart electric charger with cable and plug" width="60" style="display: block; width: 60px; height: auto; border: 0;" />
+                    </td>
+                    <td valign="middle" style="padding: 20px 10px 30px 0; border-top: 1px solid #cccccc; border-bottom: 1px solid #cccccc; vertical-align: middle;">
+                      <p style="margin: 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Smart Electric Charger x 1</p>
+                    </td>
+                    <td width="55" align="right" valign="middle" style="width: 55px; padding: 20px 0 30px; border-top: 1px solid #cccccc; border-bottom: 1px solid #cccccc; text-align: right; vertical-align: middle;">
+                      <p style="margin: 0; color: #646464; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; font-weight: bold; line-height: 28px;">$45.00</p>
+                    </td>
+                  </tr>
+                </table>
+                <table role="presentation" width="170" align="center" cellpadding="0" cellspacing="0" border="0" style="width: 170px; margin: 0 auto; border-collapse: collapse; border-spacing: 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px;">
+                  <tr>
+                    <td align="left" style="padding: 20px 0 0; text-align: left;">
+                      <p style="margin: 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Subtotal:</p>
+                    </td>
+                    <td align="right" style="padding: 20px 0 0; text-align: right;">
+                      <p style="margin: 0; color: #646464; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; font-weight: bold; line-height: 28px;">$144.99</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="left" style="padding: 20px 0 0; text-align: left;">
+                      <p style="margin: 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Shipping:</p>
+                    </td>
+                    <td align="right" style="padding: 20px 0 0; text-align: right;">
+                      <p style="margin: 0; color: #646464; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; font-weight: bold; line-height: 28px;">$5.00</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="left" style="padding: 20px 0 0; border-top: 1px solid #cccccc; text-align: left;">
+                      <p style="margin: 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Total:</p>
+                    </td>
+                    <td align="right" style="padding: 20px 0 0; border-top: 1px solid #cccccc; text-align: right;">
+                      <p style="margin: 0; color: #646464; font-family: 'Oswald', Arial, sans-serif; font-size: 20px; font-weight: bold; line-height: 30px;">$149.99</p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding: 0 20px; border-bottom: 1px solid #cccccc;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border-spacing: 0;">
+                  <tr>
+                    <td style="padding-left: 10px;">
+                      <p style="margin: 20px 0 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 20px; font-weight: bold; line-height: 30px;">Customer information</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" style="padding: 0; font-size: 0; line-height: 0; text-align: center;">
+                      <!--[if mso]>
+                      <table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0">
                         <tr>
-                          <td>
-                            <div class="product" style="padding-bottom: 20px;">
-                              <img src="img/earphones.jpg" alt="earphones" width="60">
-                              <div class="product-details">
-                                <p>Audio-tech Headphones x 1</p>
-                                <p class="price-first" style="color: #646464; font-weight: bold;">$99.99</p>
-                              </div>
-                            </div>
+                          <td width="280" valign="top">
+                      <![endif]-->
+                      <div class="stack-column" style="display: inline-block; width: 280px; max-width: 100%; vertical-align: top; font-size: 19px; line-height: normal; text-align: left;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border-spacing: 0;">
+                          <tr>
+                            <td style="padding: 10px;">
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; font-weight: bold; line-height: 28px;">Shipping address</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Peter Anderson</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">500 Shipping Street</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">San Francisco, CA 94111</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">United States</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </div>
+                      <!--[if mso]>
+                          </td>
+                          <td width="280" valign="top">
+                      <![endif]-->
+                      <div class="stack-column" style="display: inline-block; width: 280px; max-width: 100%; vertical-align: top; font-size: 19px; line-height: normal; text-align: left;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border-spacing: 0;">
+                          <tr>
+                            <td style="padding: 10px;">
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; font-weight: bold; line-height: 28px;">Billing address</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Peter Anderson</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">500 Shipping Street</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">San Francisco, CA 94111</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">United States</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </div>
+                      <!--[if mso]>
                           </td>
                         </tr>
-                     </table>
-
-                     <table class="column">
+                      </table>
+                      <![endif]-->
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" style="padding: 0; font-size: 0; line-height: 0; text-align: center;">
+                      <!--[if mso]>
+                      <table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0">
                         <tr>
-                          <td>
-                            <div class="product" style="border-top: 1px solid #cccccc; padding-top: 20px; border-bottom: 1px solid #cccccc; padding-bottom: 30px;">
-                              <img src="img/charger.jpg" alt="charger" width="60">
-                              <div class="product-details">
-                                <p>Smart Electric Charger x 1</p>
-                                <p class="product-details price" style="color: #646464; font-weight: bold;">$45.00</p>
-                              </div>
-                            </div>
+                          <td width="280" valign="top">
+                      <![endif]-->
+                      <div class="stack-column" style="display: inline-block; width: 280px; max-width: 100%; vertical-align: top; font-size: 19px; line-height: normal; text-align: left;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border-spacing: 0;">
+                          <tr>
+                            <td style="padding: 10px;">
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; font-weight: bold; line-height: 28px;">Shipping method</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Standard shipping</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </div>
+                      <!--[if mso]>
+                          </td>
+                          <td width="280" valign="top">
+                      <![endif]-->
+                      <div class="stack-column" style="display: inline-block; width: 280px; max-width: 100%; vertical-align: top; font-size: 19px; line-height: normal; text-align: left;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border-spacing: 0;">
+                          <tr>
+                            <td style="padding: 10px;">
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; font-weight: bold; line-height: 28px;">Payment method</p>
+                              <p style="margin: 19px 0; color: #000000; font-family: 'Oswald', Arial, sans-serif; font-size: 19px; line-height: 28px;">Amazon payments <span style="color: #646464; font-weight: bold;">- $149.99</span></p>
+                            </td>
+                          </tr>
+                        </table>
+                      </div>
+                      <!--[if mso]>
                           </td>
                         </tr>
-                     </table>
+                      </table>
+                      <![endif]-->
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
 
-                     <!-- Right-Aligned Columns -->
-                 <div class="right-aligned-columns" style="padding-left: 7px;">
-                    <p>Subtotal:</p>
-                    <p style="color: #646464; font-weight: bold;">$144.99</p>
-                 </div>
-                 <div class="right-aligned-columns">
-                    <p>Shipping:</p>
-                    <p style="color: #646464; font-weight: bold;">$5.00</p>
-                 </div>
-                 <div class="right-aligned-columns">
-                   <span class="total-price-span">
-                      <p>Total:</p>
-                      <p style="color: #646464; font-weight: bold; font-size: 20px;">$149.99</p>
-                   </span> 
-                 </div>
-
-                   </td>         
-                </tr>
-              </table>
-            </td>
-          </tr>
-
-          <tr>
-            <td>
-              <table width="100%" class="customer-info" style="border-bottom: 1px solid #cccccc;">
-                <tr>
-                  <td colspan="2" style="padding-left: 10px;">
-                    <p style="color: #000; font-weight: bold; font-size: 20px; margin-bottom: 0;">Customer information</p>
-                  </td>
-                </tr>
-                
-                <!-- Row 1 -->
-                <tr>
-                  <td class="column">
-                    <table width="100%" class="content">
-                      <tr>
-                        <td>
-                          <p style="color: #000; font-weight: bold;">Shipping address</p>
-                          <p>Peter Anderson</p>
-                          <p>500 Shipping Street</p>
-                          <p>San Francisco, CA 94111</p>
-                          <p>United States</p>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                  <td class="column">
-                    <table width="100%" class="content">
-                      <tr>
-                        <td>
-                          <p style="color: #000; font-weight: bold;">Billing address</p>
-                          <p>Peter Anderson</p>
-                          <p>500 Shipping Street</p>
-                          <p>San Francisco, CA 94111</p>
-                          <p>United States</p>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-                
-                <!-- Row 2 -->
-                <tr>
-                  <td class="column">
-                    <table width="100%" class="content">
-                      <tr>
-                        <td>
-                          <p style="color: #000; font-weight: bold;">Shipping method</p>
-                          <p>Standard shipping</p>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                  <td class="column">
-                    <table width="100%" class="content">
-                      <tr>
-                        <td>
-                          <p style="color: #000; font-weight: bold;">Payment method</p>
-                          <p>Amazon payments <span style="color: #646464; font-weight: bold;">- $149.99</span></p>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-            </td>
-          </tr>
-
-          <tr>
-            <td style="padding: 20px 20px 21px 20px; text-align: center;">
-              <!-- Centered Content -->
-              <a href="#"><img src="img/EmailShoppingLogo.png" alt="EmailShoppingLogo" width="200" style="vertical-align: middle; padding-right: 50px;"></a>
-              <span class="social-icons">
-                 <a href="#"><img src="img/circle-facebook.png" alt="facebook-logo" width="30"></a>
-                 <a href="#"><img src="img/circle-instagram.png" alt="instagram-logo" width="30"></a>
-                 <a href="#"><img src="img/circle-youtube.png" alt="youtube-logo" width="30"></a>
-                 <a href="#"><img src="img/circle-twitter.png" alt="twitter-logo" width="30"></a>
-                 <a href="#"><img src="img/circle-linkedin.png" alt="linkedin-logo" width="30"></a>
-              </span>
-            </td>
-         </tr>
-         
-      </table>
-   </center>
+            <tr>
+              <td align="center" style="padding: 20px 20px 21px; text-align: center;">
+                <a href="https://checkout-mail.pages.dev/" style="text-decoration: none;"><img src="https://checkout-mail.pages.dev/img/EmailShoppingLogo.png" alt="Shopping logo" width="200" style="width: 200px; height: auto; vertical-align: middle; padding-right: 50px; border: 0;" /></a>
+                <a href="https://checkout-mail.pages.dev/facebook" style="text-decoration: none;"><img src="https://checkout-mail.pages.dev/img/circle-facebook.png" alt="White Facebook logo in a blue circle" width="30" style="width: 30px; height: auto; vertical-align: middle; padding-top: 7px; border: 0;" /></a>
+                <a href="https://checkout-mail.pages.dev/instagram" style="text-decoration: none;"><img src="https://checkout-mail.pages.dev/img/circle-instagram.png" alt="White Instagram camera logo in a blue-grey circle" width="30" style="width: 30px; height: auto; vertical-align: middle; padding-top: 7px; border: 0;" /></a>
+                <a href="https://checkout-mail.pages.dev/youtube" style="text-decoration: none;"><img src="https://checkout-mail.pages.dev/img/circle-youtube.png" alt="White YouTube play button in a red circle" width="30" style="width: 30px; height: auto; vertical-align: middle; padding-top: 7px; border: 0;" /></a>
+                <a href="https://checkout-mail.pages.dev/twitter" style="text-decoration: none;"><img src="https://checkout-mail.pages.dev/img/circle-twitter.png" alt="White Twitter bird logo in a light blue circle" width="30" style="width: 30px; height: auto; vertical-align: middle; padding-top: 7px; border: 0;" /></a>
+                <a href="https://checkout-mail.pages.dev/linkedin" style="text-decoration: none;"><img src="https://checkout-mail.pages.dev/img/circle-linkedin.png" alt="White LinkedIn letters in a blue circle" width="30" style="width: 30px; height: auto; vertical-align: middle; padding-top: 7px; border: 0;" /></a>
+                <p style="margin: 15px 0 0; color: #646464; font-family: 'Oswald', Arial, sans-serif; font-size: 14px; line-height: 18px;"><a href="https://checkout-mail.pages.dev/unsubscribe" style="color: #15c; text-decoration: underline;">Unsubscribe</a> | <a href="https://checkout-mail.pages.dev/privacy" style="color: #15c; text-decoration: underline;">Privacy</a></p>
+              </td>
+            </tr>
+          </table>
+          <!--[if mso]>
+              </td>
+            </tr>
+          </table>
+          <![endif]-->
+        </td>
+      </tr>
+    </table>
+  </center>
 </body>
 </html>
-
